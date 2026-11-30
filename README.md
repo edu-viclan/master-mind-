@@ -17,3 +17,6 @@ Viktor vantar mig leonardo och funderar på hur man ska på in  och gämföra i 
 
 den 26 nov 2026 
 idag har victor och leonardo byggd en massa på UI,en på vårat spel. vi har kommigt en bit och det komemr gå bra. 
+
+den 30 nov 2026 en måndag kl 09.18 
+Victor och leonardo har de-buggad koden så att den ska fungera. samt att nästa lektion ska vi bygga i hop så att den kan deterktera om man har vunnigt eller förlorat. 
